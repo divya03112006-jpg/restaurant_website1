@@ -1,0 +1,21 @@
+{
+  "name": "meatking-restaurant",
+  "version": "1.0.0",
+  "description": "Premium Steakhouse single-page restaurant website built with HTML, CSS, and vanilla JavaScript.",
+  "main": "index.html",
+  "scripts": {
+    "dev": "http-server -p 3000 -c-1 -o"
+  },
+  "keywords": [
+    "restaurant",
+    "steakhouse",
+    "website",
+    "vanilla-js",
+    "css"
+  ],
+  "author": "Antigravity",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}

@@ -1,0 +1,758 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="MeatKing - Experience the finest cuts of premium dry-aged USDA Prime steaks, grilled to perfection over hardwood charcoal. Book your table today.">
+    <title>MeatKing Steakhouse | Premium Dining Experience</title>
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/menu_ribeye.png">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Back to Top Button -->
+    <button id="backToTopBtn" aria-label="Back to Top"><i class="fas fa-chevron-up"></i></button>
+
+    <!-- Top Contact Bar -->
+    <div class="top-bar">
+        <div class="container top-bar-content">
+            <div class="top-bar-info">
+                <span><i class="far fa-clock gold-text"></i> Mon - Sun: 5:00 PM - 11:00 PM</span>
+                <span><i class="fas fa-phone gold-text"></i> <a href="tel:+15551234567">+1 (555) 123-4567</a></span>
+                <span><i class="fas fa-map-marker-alt gold-text"></i> 100 Steakhouse Way, New York, NY</span>
+            </div>
+            <div class="top-bar-socials">
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                <a href="#" aria-label="Yelp"><i class="fab fa-yelp"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header Navigation -->
+    <header class="main-header">
+        <div class="container header-container">
+            <!-- Logo -->
+            <a href="#home" class="logo">
+                MEAT<span class="gold-text">KING</span>
+            </a>
+
+            <!-- Desktop Navigation Links -->
+            <nav class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#menu" class="nav-link">Menu</a></li>
+                    <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                    <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                    <li class="mobile-cta"><a href="#contact" class="btn btn-gold scroll-to-booking">Book A Table</a></li>
+                </ul>
+            </nav>
+
+            <!-- CTA Button -->
+            <div class="header-cta">
+                <a href="#contact" class="btn btn-gold scroll-to-booking">Book A Table</a>
+            </div>
+
+            <!-- Hamburger Button for Mobile -->
+            <button class="hamburger-toggle" id="hamburgerToggle" aria-label="Toggle Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-bg-overlay"></div>
+        <div class="container hero-content">
+            <span class="hero-subtitle gold-text">FINEST STEAKS & CHOP HOUSE</span>
+            <h1 class="hero-title">Savor the True Art of <br><span>Premium Steaks</span></h1>
+            <p class="hero-description">Where culinary heritage meets master craftsmanship. We source USDA Prime cuts, dry-aged in-house for 28 days, and flame-grilled over local cherrywood embers.</p>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn btn-gold">Explore Our Menu</a>
+                <a href="#contact" class="btn btn-outline scroll-to-booking">Reserve a Table</a>
+            </div>
+        </div>
+        <!-- Scroll Down indicator -->
+        <a href="#about" class="scroll-down-indicator" aria-label="Scroll Down">
+            <span class="mouse">
+                <span class="wheel"></span>
+            </span>
+        </a>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section section-padding">
+        <div class="container">
+            <div class="about-grid">
+                <!-- About Images (Overlapping Collage) -->
+                <div class="about-images-container">
+                    <div class="about-image-wrapper img-1-wrapper">
+                        <img src="assets/about_chef.png" alt="Chef plating steak" class="about-img about-img-1" loading="lazy">
+                    </div>
+                    <div class="about-image-wrapper img-2-wrapper">
+                        <img src="assets/about_interior.png" alt="MeatKing Dining Interior" class="about-img about-img-2" loading="lazy">
+                    </div>
+                </div>
+
+                <!-- About Text & Info -->
+                <div class="about-text-container">
+                    <div class="section-header">
+                        <span class="sub-header gold-text">OUR LEGACY</span>
+                        <h2 class="section-title">A Symphony of Flame, Smoke & Flavor</h2>
+                    </div>
+                    <p class="about-p">Founded with a passion for unmatched culinary experiences, MeatKing brings premium steak dining to a whole new level. Our executive chef hand-selects every cuts, focusing on intense marbling, clean grass-fed flavors, and optimal dry-aging conditions.</p>
+                    
+                    <p class="about-p">Whether you are gathered for an intimate dinner, a business banquet, or a family milestone, our warm ambiance, curated wine cellar, and meticulous service will make your evening unforgettable.</p>
+
+                    <!-- Quote Block -->
+                    <blockquote class="chef-quote">
+                        <p>"Cooking steak is a dialogue with the flame. It requires patience, respect for the product, and a deep understanding of fire."</p>
+                        <cite class="gold-text">— Chef Marcus Sterling, Executive Chef</cite>
+                    </blockquote>
+
+                    <!-- Hours details -->
+                    <div class="about-hours">
+                        <h3><i class="far fa-clock gold-text"></i> Hours of Operation</h3>
+                        <ul class="hours-list">
+                            <li><span>Monday - Thursday</span> <span>5:00 PM - 10:00 PM</span></li>
+                            <li><span>Friday - Saturday</span> <span>4:30 PM - 11:00 PM</span></li>
+                            <li><span>Sunday</span> <span>4:00 PM - 10:00 PM</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu-section section-padding">
+        <div class="container">
+            <!-- Section Header -->
+            <div class="section-header text-center">
+                <span class="sub-header gold-text">CRAFTED WITH PASSION</span>
+                <h2 class="section-title">Explore Our Seasonal Menu</h2>
+                <p class="section-desc">Every dish is prepared using locally sourced organic ingredients, accompanied by the finest house-made sauces and sides.</p>
+            </div>
+
+            <!-- Menu Categories Filter -->
+            <div class="menu-filter-container">
+                <button class="menu-filter-btn active" data-filter="all">All Dishes</button>
+                <button class="menu-filter-btn" data-filter="appetizers">Appetizers</button>
+                <button class="menu-filter-btn" data-filter="mains">Mains</button>
+                <button class="menu-filter-btn" data-filter="desserts">Desserts</button>
+                <button class="menu-filter-btn" data-filter="drinks">Beverages</button>
+            </div>
+
+            <!-- Menu Grid -->
+            <div class="menu-grid">
+                <!-- Item 1: Appetizer (Beef Tartare) -->
+                <div class="menu-item show" data-category="appetizers">
+                    <div class="menu-item-image-wrapper">
+                        <img src="assets/menu_tartare.png" alt="Wagyu Beef Tartare" class="menu-item-img" loading="lazy">
+                        <span class="menu-item-badge">Chef's Signature</span>
+                    </div>
+                    <div class="menu-item-details">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-title">Wagyu Beef Tartare</h3>
+                            <span class="menu-item-price">$24</span>
+                        </div>
+                        <p class="menu-item-description">Hand-cut Wagyu beef, organic quail egg yolk, cornichons, shallots, dijonnaise, toasted artisan sourdough.</p>
+                        <div class="menu-item-tags">
+                            <span class="tag">GF Option</span>
+                            <span class="tag">Raw</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 2: Appetizer (Garlic Butter Prawns) -->
+                <div class="menu-item show" data-category="appetizers">
+                    <div class="menu-item-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1625938146369-adc83368bda7?auto=format&fit=crop&w=600&q=80" alt="Garlic Butter Prawns" class="menu-item-img" loading="lazy">
+                    </div>
+                    <div class="menu-item-details">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-title">Garlic Butter Prawns</h3>
+                            <span class="menu-item-price">$19</span>
+                        </div>
+                        <p class="menu-item-description">Seared wild-caught tiger prawns, white wine garlic reduction, smoked paprika butter, parsley, grilled rustic baguette.</p>
+                        <div class="menu-item-tags">
+                            <span class="tag">Seafood</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 3: Appetizer (Bone Marrow) -->
+                <div class="menu-item show" data-category="appetizers">
+                    <div class="menu-item-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1608897013039-887f21d8c804?auto=format&fit=crop&w=600&q=80" alt="Roasted Bone Marrow" class="menu-item-img" loading="lazy">
+                    </div>
+                    <div class="menu-item-details">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-title">Roasted Bone Marrow</h3>
+                            <span class="menu-item-price">$22</span>
+                        </div>
+                        <p class="menu-item-description">Canoe-cut beef marrow bones, roasted garlic herb crust, fresh house chimichurri, pickled red onions, rustic toast.</p>
+                        <div class="menu-item-tags">
+                            <span class="tag">Rich</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 4: Main (Tomahawk) -->
+                <div class="menu-item show" data-category="mains">
+                    <div class="menu-item-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=600&q=80" alt="Signature Tomahawk Steak" class="menu-item-img" loading="lazy">
+                        <span class="menu-item-badge">Shareable</span>
+                    </div>
+                    <div class="menu-item-details">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-title">Signature Tomahawk</h3>
+                            <span class="menu-item-price">$110</span>
+                        </div>
+                        <p class="menu-item-description">40oz long-bone USDA Prime ribeye, dry-aged 35 days, flame-grilled, brushed with bone marrow butter, served with sea salt flakes.</p>
+                        <div class="menu-item-tags">
+                            <span class="tag">Signature</span>
+                            <span class="tag">Dry Aged</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 5: Main (Ribeye) -->
+                <div class="menu-item show" data-category="mains">
+                    <div class="menu-item-image-wrapper">
+                        <img src="assets/menu_ribeye.png" alt="USDA Prime Ribeye" class="menu-item-img" loading="lazy">
+                        <span class="menu-item-badge">Best Seller</span>
+                    </div>
+                    <div class="menu-item-details">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-title">Dry-Aged Ribeye</h3>
+                            <span class="menu-item-price">$48</span>
+                        </div>
+                        <p class="menu-item-description">16oz USDA Prime ribeye steak, dry-aged for 28 days. Incredibly marbled, tender, juicy, served with roasted garlic and asparagus.</p>
+                        <div class="menu-item-tags">
+                            <span class="tag">Gluten Free</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 6: Main (Filet Mignon) -->
+                <div class="menu-item show" data-category="mains">
+                    <div class="menu-item-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1558030006-450675393462?auto=format&fit=crop&w=600&q=80" alt="Filet Mignon" class="menu-item-img" loading="lazy">
+                    </div>
+                    <div class="menu-item-details">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-title">Filet Mignon</h3>
+                            <span class="menu-item-price">$42</span>
+                        </div>
+                        <p class="menu-item-description">8oz tender center-cut tenderloin, served over rich truffle potato mash, finished with a classic Bordelaise red wine reduction.</p>
+                        <div class="menu-item-tags">
+                            <span class="tag">Tender</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 7: Dessert (Molten Lava Cake) -->
+                <div class="menu-item show" data-category="desserts">
+                    <div class="menu-item-image-wrapper">
+                        <img src="assets/menu_souffle.png" alt="Molten Chocolate Lava Cake" class="menu-item-img" loading="lazy">
+                    </div>
+                    <div class="menu-item-details">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-title">Chocolate Lava Cake</h3>
+                            <span class="menu-item-price">$12</span>
+                        </div>
+                        <p class="menu-item-description">Decadent warm molten Valrhona chocolate cake, dusting of organic powdered sugar, rich Madagascar vanilla ice cream, berry coulis.</p>
+                        <div class="menu-item-tags">
+                            <span class="tag">Vegetarian</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 8: Dessert (Crème Brûlée) -->
+                <div class="menu-item show" data-category="desserts">
+                    <div class="menu-item-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1516685018646-549198525c1b?auto=format&fit=crop&w=600&q=80" alt="Crème Brûlée" class="menu-item-img" loading="lazy">
+                    </div>
+                    <div class="menu-item-details">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-title">Classic Crème Brûlée</h3>
+                            <span class="menu-item-price">$11</span>
+                        </div>
+                        <p class="menu-item-description">Traditional baked Madagascar vanilla bean custard with a crisp, blowtorched caramelized sugar shell and fresh raspberries.</p>
+                        <div class="menu-item-tags">
+                            <span class="tag">Vegetarian</span>
+                            <span class="tag">GF</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 9: Drink (Smoked Old Fashioned) -->
+                <div class="menu-item show" data-category="drinks">
+                    <div class="menu-item-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=600&q=80" alt="Smoked Old Fashioned" class="menu-item-img" loading="lazy">
+                        <span class="menu-item-badge">Popular</span>
+                    </div>
+                    <div class="menu-item-details">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-title">Smoked Old Fashioned</h3>
+                            <span class="menu-item-price">$18</span>
+                        </div>
+                        <p class="menu-item-description">Double-oaked Kentucky Bourbon, Angostura bitters, Demerara sugar syrup, orange oils, tableside cherrywood cold smoke dome presentation.</p>
+                        <div class="menu-item-tags">
+                            <span class="tag">Alcoholic</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 10: Drink (Crimson Negroni) -->
+                <div class="menu-item show" data-category="drinks">
+                    <div class="menu-item-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=600&q=80" alt="Crimson Negroni" class="menu-item-img" loading="lazy">
+                    </div>
+                    <div class="menu-item-details">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-title">Crimson Negroni</h3>
+                            <span class="menu-item-price">$16</span>
+                        </div>
+                        <p class="menu-item-description">Artisanal dry gin, Campari bitter, sweet vermouth, stirred over a hand-carved crystal ice block, garnished with fresh orange twist.</p>
+                        <div class="menu-item-tags">
+                            <span class="tag">Alcoholic</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Item 11: Drink (Cabernet Sauvignon) -->
+                <div class="menu-item show" data-category="drinks">
+                    <div class="menu-item-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1506377247377-2a5b3b417ebb?auto=format&fit=crop&w=600&q=80" alt="Cabernet Sauvignon" class="menu-item-img" loading="lazy">
+                    </div>
+                    <div class="menu-item-details">
+                        <div class="menu-item-header">
+                            <h3 class="menu-item-title">Cabernet Sauvignon</h3>
+                            <span class="menu-item-price">$15 <small>/ glass</small></span>
+                        </div>
+                        <p class="menu-item-description">Reserve selection from Napa Valley. Bold tannins, rich dark cherry, cassis, and subtle notes of vanilla-oak aging.</p>
+                        <div class="menu-item-tags">
+                            <span class="tag">Wine</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Carousel Section -->
+    <section id="gallery" class="gallery-section section-padding">
+        <div class="container">
+            <!-- Section Header -->
+            <div class="section-header text-center">
+                <span class="sub-header gold-text">VISUAL JOURNEY</span>
+                <h2 class="section-title">The Steakhouse Experience</h2>
+                <p class="section-desc">Take a glance inside our kitchen and dining hall, showcasing the exquisite plates and luxurious ambiance that define MeatKing.</p>
+            </div>
+
+            <!-- Carousel Wrapper -->
+            <div class="carousel-container">
+                <div class="carousel-track-container">
+                    <ul class="carousel-track" id="carouselTrack">
+                        <!-- Slide 1 -->
+                        <li class="carousel-slide current-slide">
+                            <img src="assets/hero_bg.png" alt="Sizzling steak on cast iron skillet" class="carousel-img">
+                            <div class="slide-caption">
+                                <h3>Hardwood Grilling</h3>
+                                <p>Sizzling USDA prime cuts fresh off the cherrywood embers.</p>
+                            </div>
+                        </li>
+                        <!-- Slide 2 -->
+                        <li class="carousel-slide">
+                            <img src="assets/about_chef.png" alt="Chef plating steak" class="carousel-img">
+                            <div class="slide-caption">
+                                <h3>Master Plating</h3>
+                                <p>Culinary precision and visual excellence in every dish.</p>
+                            </div>
+                        </li>
+                        <!-- Slide 3 -->
+                        <li class="carousel-slide">
+                            <img src="assets/about_interior.png" alt="Cozy warm lighting and leather booths" class="carousel-img">
+                            <div class="slide-caption">
+                                <h3>Premium Dining Room</h3>
+                                <p>Warm leather booths, intimate lighting, and a cozy atmosphere.</p>
+                            </div>
+                        </li>
+                        <!-- Slide 4 -->
+                        <li class="carousel-slide">
+                            <img src="assets/menu_tartare.png" alt="Gourmet beef tartare" class="carousel-img">
+                            <div class="slide-caption">
+                                <h3>Artisanal Appetizers</h3>
+                                <p>Wagyu Beef Tartare with quail egg yolk and crusty baguette.</p>
+                            </div>
+                        </li>
+                        <!-- Slide 5 -->
+                        <li class="carousel-slide">
+                            <img src="assets/menu_ribeye.png" alt="Medium rare ribeye steak sliced" class="carousel-img">
+                            <div class="slide-caption">
+                                <h3>USDA Prime Cuts</h3>
+                                <p>Tender 28-day dry-aged ribeye seared with fresh rosemary.</p>
+                            </div>
+                        </li>
+                        <!-- Slide 6 -->
+                        <li class="carousel-slide">
+                            <img src="assets/menu_souffle.png" alt="Chocolate lava cake dessert" class="carousel-img">
+                            <div class="slide-caption">
+                                <h3>Luxurious Desserts</h3>
+                                <p>Molten chocolate cake, vanilla ice cream, and fresh raspberries.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Carousel Controls -->
+                <button class="carousel-button carousel-button-left" id="prevBtn" aria-label="Previous Slide">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="carousel-button carousel-button-right" id="nextBtn" aria-label="Next Slide">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+
+                <!-- Carousel Indicators -->
+                <div class="carousel-nav" id="carouselNav">
+                    <button class="carousel-indicator current-slide-indicator" aria-label="Slide 1"></button>
+                    <button class="carousel-indicator" aria-label="Slide 2"></button>
+                    <button class="carousel-indicator" aria-label="Slide 3"></button>
+                    <button class="carousel-indicator" aria-label="Slide 4"></button>
+                    <button class="carousel-indicator" aria-label="Slide 5"></button>
+                    <button class="carousel-indicator" aria-label="Slide 6"></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightboxModal">
+        <span class="lightbox-close" id="lightboxClose">&times;</span>
+        <img class="lightbox-content" id="lightboxImg" alt="Enlarged gallery view">
+        <div id="lightboxCaption" class="lightbox-caption"></div>
+    </div>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials-section section-padding">
+        <div class="container">
+            <!-- Section Header -->
+            <div class="section-header text-center">
+                <span class="sub-header gold-text">GUEST REVIEWS</span>
+                <h2 class="section-title">What Our Guests Say</h2>
+                <p class="section-desc">We take pride in providing a memorable dining experience. Read some of the reviews left by our valued patrons.</p>
+            </div>
+
+            <!-- Testimonials Grid -->
+            <div class="testimonials-grid">
+                <!-- Testimonial 1 -->
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"The dry-aged Ribeye was an absolute masterpiece. Seared to a perfect medium-rare, it melted in my mouth. Combined with the rustic, warm atmosphere and exceptional wine list, MeatKing is easily our new favorite steakhouse."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <span>SJ</span>
+                        </div>
+                        <div class="author-info">
+                            <h4 class="author-name">Sarah Jenkins</h4>
+                            <span class="author-title gold-text">Food Critic, NYC Dining</span>
+                        </div>
+                    </div>
+                    <i class="fas fa-quote-right quote-icon"></i>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"From the moment we walked in, the service was impeccable. The roasted bone marrow was incredibly rich and flavorful, and the tableside presentation of the Smoked Old Fashioned was spectacular."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <span>DC</span>
+                        </div>
+                        <div class="author-info">
+                            <h4 class="author-name">David Chen</h4>
+                            <span class="author-title gold-text">Culinary Blogger</span>
+                        </div>
+                    </div>
+                    <i class="fas fa-quote-right quote-icon"></i>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"We celebrated our anniversary here and it was perfect. The molten chocolate lava cake is to die for, and the staff surprised us with a complimentary glass of Cabernet. A truly premium experience!"</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <span>ER</span>
+                        </div>
+                        <div class="author-info">
+                            <h4 class="author-name">Emily & James Roberts</h4>
+                            <span class="author-title gold-text">Loyal Patrons</span>
+                        </div>
+                    </div>
+                    <i class="fas fa-quote-right quote-icon"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Booking Section -->
+    <section id="contact" class="contact-section section-padding">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Reservation / Contact Form -->
+                <div class="contact-form-container">
+                    <div class="section-header">
+                        <span class="sub-header gold-text">ONLINE RESERVATION</span>
+                        <h2 class="section-title">Reserve Your Table</h2>
+                        <p>Secure your dining experience at MeatKing. For parties larger than 8, please call us directly.</p>
+                    </div>
+
+                    <form id="reservationForm" class="reservation-form" novalidate>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="formName">Full Name *</label>
+                                <input type="text" id="formName" name="name" placeholder="John Doe" required>
+                                <span class="error-msg" id="nameError">Name is required</span>
+                            </div>
+                            <div class="form-group">
+                                <label for="formEmail">Email Address *</label>
+                                <input type="email" id="formEmail" name="email" placeholder="john@example.com" required>
+                                <span class="error-msg" id="emailError">Please enter a valid email address</span>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="formPhone">Phone Number *</label>
+                                <input type="tel" id="formPhone" name="phone" placeholder="(555) 000-0000" required>
+                                <span class="error-msg" id="phoneError">Please enter a valid 10-digit phone number</span>
+                            </div>
+                            <div class="form-group">
+                                <label for="formGuests">Number of Guests *</label>
+                                <select id="formGuests" name="guests" required>
+                                    <option value="" disabled selected>Select guests</option>
+                                    <option value="1">1 Person</option>
+                                    <option value="2">2 People</option>
+                                    <option value="3">3 People</option>
+                                    <option value="4">4 People</option>
+                                    <option value="5">5 People</option>
+                                    <option value="6">6 People</option>
+                                    <option value="7">7 People</option>
+                                    <option value="8">8 People</option>
+                                </select>
+                                <span class="error-msg" id="guestsError">Please select party size</span>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="formDate">Date *</label>
+                                <input type="date" id="formDate" name="date" required>
+                                <span class="error-msg" id="dateError">Please select a future date</span>
+                            </div>
+                            <div class="form-group">
+                                <label for="formTime">Time *</label>
+                                <select id="formTime" name="time" required>
+                                    <option value="" disabled selected>Select time slot</option>
+                                    <option value="17:00">5:00 PM</option>
+                                    <option value="17:30">5:30 PM</option>
+                                    <option value="18:00">6:00 PM</option>
+                                    <option value="18:30">6:30 PM</option>
+                                    <option value="19:00">7:00 PM</option>
+                                    <option value="19:30">7:30 PM</option>
+                                    <option value="20:00">8:00 PM</option>
+                                    <option value="20:30">8:30 PM</option>
+                                    <option value="21:00">9:00 PM</option>
+                                    <option value="21:30">9:30 PM</option>
+                                    <option value="22:00">10:00 PM</option>
+                                </select>
+                                <span class="error-msg" id="timeError">Please select a dining time</span>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="formMessage">Special Requests / Dietary Restrictions</label>
+                            <textarea id="formMessage" name="message" rows="4" placeholder="Let us know if you are celebrating a special occasion, have allergies, or need wheelchair access..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-gold btn-block" id="formSubmitBtn">
+                            <span>Confirm Reservation</span>
+                            <i class="fas fa-calendar-check icon-right"></i>
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Contact Info & Styled Map -->
+                <div class="contact-info-container">
+                    <div class="section-header">
+                        <span class="sub-header gold-text">CONNECT WITH US</span>
+                        <h2 class="section-title">Where to Find Us</h2>
+                    </div>
+
+                    <div class="info-blocks">
+                        <div class="info-block">
+                            <div class="info-icon-wrapper">
+                                <i class="fas fa-map-marked-alt"></i>
+                            </div>
+                            <div class="info-block-text">
+                                <h3>Location</h3>
+                                <p>100 Steakhouse Way, Midtown Manhattan, New York, NY 10001</p>
+                            </div>
+                        </div>
+
+                        <div class="info-block">
+                            <div class="info-icon-wrapper">
+                                <i class="fas fa-phone-alt"></i>
+                            </div>
+                            <div class="info-block-text">
+                                <h3>Phone Reservations</h3>
+                                <p><a href="tel:+15551234567">+1 (555) 123-4567</a></p>
+                            </div>
+                        </div>
+
+                        <div class="info-block">
+                            <div class="info-icon-wrapper">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="info-block-text">
+                                <h3>Email Contact</h3>
+                                <p><a href="mailto:reservations@meatking.com">reservations@meatking.com</a></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Custom Styled Map Frame -->
+                    <div class="map-wrapper">
+                        <!-- Dark theme customized google maps iframe -->
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m10!1m3!1d3022.617540292723!2d-73.9868546845939!3d40.74844047932828!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259a9b3117469%3A0xd134e199a405a163!2sEmpire%20State%20Building!5e0!3m2!1sen!2sus!4v1680000000000!5m2!1sen!2sus"
+                            width="100%" 
+                            height="100%" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade"
+                            title="MeatKing Location Map"
+                            aria-label="Map showing MeatKing steakhouse location">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Modal Dialog -->
+    <div class="modal" id="successModal">
+        <div class="modal-dialog">
+            <button class="modal-close" id="modalCloseBtn" aria-label="Close dialog">&times;</button>
+            <div class="modal-icon-wrapper">
+                <i class="fas fa-check-circle"></i>
+            </div>
+            <h3 class="modal-title">Reservation Confirmed!</h3>
+            <p class="modal-subtitle">Thank you for choosing MeatKing. Your table has been reserved.</p>
+            
+            <div class="modal-summary" id="modalSummary">
+                <!-- Filled dynamically via JS -->
+            </div>
+
+            <p class="modal-footer-note">A confirmation email along with your reservation details has been sent. We look forward to hosting you!</p>
+            <button class="btn btn-gold btn-block" id="modalCloseAction">See You There</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <!-- Footer About -->
+            <div class="footer-col footer-about">
+                <a href="#home" class="footer-logo">MEAT<span class="gold-text">KING</span></a>
+                <p>An upscale dining establishment committed to serving premium dry-aged USDA Prime steaks, fresh seafood, and handcrafted cocktails in an atmosphere of refined luxury.</p>
+                <div class="footer-socials">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="Yelp"><i class="fab fa-yelp"></i></a>
+                </div>
+            </div>
+
+            <!-- Footer Links -->
+            <div class="footer-col footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">Our Story</a></li>
+                    <li><a href="#menu">Our Menu</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#testimonials">Reviews</a></li>
+                    <li><a href="#contact">Book a Table</a></li>
+                </ul>
+            </div>
+
+            <!-- Footer Contact -->
+            <div class="footer-col footer-contact">
+                <h3>Get in Touch</h3>
+                <p><i class="fas fa-map-marker-alt gold-text"></i> 100 Steakhouse Way, New York, NY</p>
+                <p><i class="fas fa-phone-alt gold-text"></i> +1 (555) 123-4567</p>
+                <p><i class="fas fa-envelope gold-text"></i> reservations@meatking.com</p>
+            </div>
+
+            <!-- Footer Newsletter -->
+            <div class="footer-col footer-newsletter">
+                <h3>Newsletter</h3>
+                <p>Subscribe to receive special offers, tasting event notices, and recipes from our kitchen.</p>
+                <form class="newsletter-form" id="newsletterForm" onsubmit="event.preventDefault(); alert('Thank you for subscribing!'); this.reset();">
+                    <input type="email" placeholder="Your Email Address" required aria-label="Email for Newsletter">
+                    <button type="submit" aria-label="Subscribe"><i class="fas fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+
+        <div class="footer-bottom text-center">
+            <div class="container footer-bottom-content">
+                <p>&copy; 2026 MeatKing Steakhouse. All Rights Reserved. Built with passion for exquisite taste.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+</html>
